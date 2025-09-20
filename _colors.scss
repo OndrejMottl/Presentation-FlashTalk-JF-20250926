@@ -1,64 +1,218 @@
 // This file is auto-generated from colors.json. Do not edit directly.
-$black: #000000ff;
-.reveal .bg-black { background-color: #000000ff; }
-.text-color-black { color: #000000ff; }
-.text-background-black {
-background-color: #000000ff;
-padding: $smallMargin;
-border-radius: 5px;
- }
 
-$white: #ffffffff;
-.reveal .bg-white { background-color: #ffffffff; }
-.text-color-white { color: #ffffffff; }
+// Color definitions
+$white: #F2F4F2;
+$black: #1F2937;
+$teal: #00857E;
+$pistachio: #87BF79;
+$seal_brown: #641F03;
+$dark_green: #002A28;
+$fulvous: #D47F14;
+$lightCodeBackground: #F2F4F2;
+$tableStripeBackground: #F2F4F2;
+$blockquoteBackground: #F2F4F2;
+$codeBlockBackground: #F2F4F2;
+$shadowBackground: #F2F4F2;
+
+// Color classes
+// Color: white
+.reveal .bg-white { background-color: #F2F4F2; }
+.text-color-white { color: #F2F4F2 !important; }
 .text-background-white {
-background-color: #ffffffff;
-padding: $smallMargin;
-border-radius: 5px;
- }
+  background-color: #F2F4F2;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-white {
+  background-color: #F2F4F2;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
 
-$grey: #808080ff;
-.reveal .bg-grey { background-color: #808080ff; }
-.text-color-grey { color: #808080ff; }
-.text-background-grey {
-background-color: #808080ff;
-padding: $smallMargin;
-border-radius: 5px;
- }
+// Color: black
+.reveal .bg-black { background-color: #1F2937; }
+.text-color-black { color: #1F2937 !important; }
+.text-background-black {
+  background-color: #1F2937;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-black {
+  background-color: #1F2937;
+  color: $white;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
 
-$byzantium: #8f286fff;
-.reveal .bg-byzantium { background-color: #8f286fff; }
-.text-color-byzantium { color: #8f286fff; }
-.text-background-byzantium {
-background-color: #8f286fff;
-padding: $smallMargin;
-border-radius: 5px;
- }
+// Color: teal
+.reveal .bg-teal { background-color: #00857E; }
+.text-color-teal { color: #00857E !important; }
+.text-background-teal {
+  background-color: #00857E;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-teal {
+  background-color: #00857E;
+  color: $white;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
 
-$harvest-gold: #eca400ff;
-.reveal .bg-harvest-gold { background-color: #eca400ff; }
-.text-color-harvest-gold { color: #eca400ff; }
-.text-background-harvest-gold {
-background-color: #eca400ff;
-padding: $smallMargin;
-border-radius: 5px;
- }
+// Color: pistachio
+.reveal .bg-pistachio { background-color: #87BF79; }
+.text-color-pistachio { color: #87BF79 !important; }
+.text-background-pistachio {
+  background-color: #87BF79;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-pistachio {
+  background-color: #87BF79;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
 
-$persian-green: #1b998bff;
-.reveal .bg-persian-green { background-color: #1b998bff; }
-.text-color-persian-green { color: #1b998bff; }
-.text-background-persian-green {
-background-color: #1b998bff;
-padding: $smallMargin;
-border-radius: 5px;
- }
+// Color: seal_brown
+.reveal .bg-seal_brown { background-color: #641F03; }
+.text-color-seal_brown { color: #641F03 !important; }
+.text-background-seal_brown {
+  background-color: #641F03;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-seal_brown {
+  background-color: #641F03;
+  color: $white;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
 
-$cerulean: #006992ff;
-.reveal .bg-cerulean { background-color: #006992ff; }
-.text-color-cerulean { color: #006992ff; }
-.text-background-cerulean {
-background-color: #006992ff;
-padding: $smallMargin;
-border-radius: 5px;
- }
+// Color: dark_green
+.reveal .bg-dark_green { background-color: #002A28; }
+.text-color-dark_green { color: #002A28 !important; }
+.text-background-dark_green {
+  background-color: #002A28;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-dark_green {
+  background-color: #002A28;
+  color: $white;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+// Color: fulvous
+.reveal .bg-fulvous { background-color: #D47F14; }
+.text-color-fulvous { color: #D47F14 !important; }
+.text-background-fulvous {
+  background-color: #D47F14;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-fulvous {
+  background-color: #D47F14;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+// Color: lightCodeBackground
+.reveal .bg-lightCodeBackground { background-color: #F2F4F2; }
+.text-color-lightCodeBackground { color: #F2F4F2 !important; }
+.text-background-lightCodeBackground {
+  background-color: #F2F4F2;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-lightCodeBackground {
+  background-color: #F2F4F2;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+// Color: tableStripeBackground
+.reveal .bg-tableStripeBackground { background-color: #F2F4F2; }
+.text-color-tableStripeBackground { color: #F2F4F2 !important; }
+.text-background-tableStripeBackground {
+  background-color: #F2F4F2;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-tableStripeBackground {
+  background-color: #F2F4F2;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+// Color: blockquoteBackground
+.reveal .bg-blockquoteBackground { background-color: #F2F4F2; }
+.text-color-blockquoteBackground { color: #F2F4F2 !important; }
+.text-background-blockquoteBackground {
+  background-color: #F2F4F2;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-blockquoteBackground {
+  background-color: #F2F4F2;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+// Color: codeBlockBackground
+.reveal .bg-codeBlockBackground { background-color: #F2F4F2; }
+.text-color-codeBlockBackground { color: #F2F4F2 !important; }
+.text-background-codeBlockBackground {
+  background-color: #F2F4F2;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-codeBlockBackground {
+  background-color: #F2F4F2;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+// Color: shadowBackground
+.reveal .bg-shadowBackground { background-color: #F2F4F2; }
+.text-color-shadowBackground { color: #F2F4F2 !important; }
+.text-background-shadowBackground {
+  background-color: #F2F4F2;
+  padding: $smallMargin;
+  border-radius: 5px;
+}
+.text-highlight-shadowBackground {
+  background-color: #F2F4F2;
+  color: $black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+
+// LoQE Brand Guidelines - direct color usage
+$body-color: $black !default;
+$backgroundColor: $white !default;
+$headingColor: $dark-green !default;
+$link-color: $fulvous !default;
+$selection-bg: $pistachio !default;
+$code-color: $black !default;
+$accent-color: $fulvous !default;
+
+// HTML-specific color variables for compatibility
+$body-bg: $backgroundColor !default;
+$link-hover-color: darken($fulvous, 15%) !default;
+
+// Additional LoQE brand utilities
+.text-color-body { color: $body-color !important; }
+.text-color-background { color: $backgroundColor !important; }
+.text-color-heading { color: $headingColor !important; }
+.text-color-link { color: $link-color !important; }
+.text-color-accent { color: $accent-color !important; }
 
