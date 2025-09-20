@@ -1,52 +1,96 @@
-# Presentation template
+# Flash Talk Presentation - Science School of Quantitative Ecology 2025
 
-Template for a general structure and style of a presentation
+This repository contains a flash talk presentation for the Science School of Quantitative Ecology 2025, presented by the Laboratory of Quantitative Ecology (LoQE).
 
-## General info
+## About
 
-This template is using [Quarto](https://quarto.org/) and [Reveal.js](https://revealjs.com) to make a presentation.
+This presentation was created using [Quarto](https://quarto.org/) and [Reveal.js](https://revealjs.com) framework, featuring:
+
+- Custom LoQE branding and color scheme
+- Dynamic QR code generation for easy access
+- Responsive design with embedded resources
+- Custom fonts and styling
+
+## Project Structure
+
+- `presentation.qmd` - Main presentation content in Quarto markdown
+- `custom_theme.scss` - Custom styling and LoQE brand colors
+- `_quarto.yml` - Quarto project configuration
+- `R/` - R scripts for configuration and rendering
+- `Materials/` - Images, logos, and generated QR codes
+
+## Quick Access
+
+🖥️ **Live Presentation**: [https://ondrejmottl.github.io/Presentation-FlashTalk-JF-20250926/](https://ondrejmottl.github.io/Presentation-FlashTalk-JF-20250926/)
+
+😸 **Source Code**: [https://github.com/OndrejMottl/Presentation-FlashTalk-JF-20250926](https://github.com/OndrejMottl/Presentation-FlashTalk-JF-20250926)
 
 ## Setup
 
-### Getting started
+### Prerequisites
 
-Getting the presentation template is easy. There are two ways to get the template:
+To work with this presentation, you need:
 
-1. If a user has a [GitHub account](https://github.com/), the easiest way is to create your own GitHub repo using this GitHub template. More details about how to use GitHub templates are on [GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
-2. Use can download the latest [Release](https://github.com/OndrejMottl/quarto_revealjs_template/releases) of the Workflow as a zip file.
+1. **Quarto** - Follow installation instructions at [quarto.org](https://quarto.org/docs/getting-started/installation.html)
+2. **R** (optional) - For running R scripts and generating QR codes
+3. **Git** - For version control
 
-### Installation of Quarto
+### Local Development
 
-To install Quarto, follow the instructions on the [Quarto website](https://quarto.org/docs/getting-started/installation.html).
+1. Clone this repository:
+```bash
+git clone https://github.com/OndrejMottl/Presentation-FlashTalk-JF-20250926.git
+cd Presentation-FlashTalk-JF-20250926
+```
 
-## Edits
+2. Install R dependencies (if using R features):
+```r
+renv::restore()
+```
 
-Edit the `presentation.qmd` file to create your presentation. The file is divided into sections, each section is a slide.
+## Usage
 
-See the [Quarto documentation](https://quarto.org/docs/) for more information on how to use Quarto.
+### Rendering the Presentation
 
-### Theme
+The presentation can be rendered using:
 
-The theme is set by the `custom_theme.scss`, please adjust it to your needs.
-
-See the [demo presentation with all functionality](https://ondrejmottl.github.io/quarto_revealjs_template/)
-
-The default color palette is:
-
-![Color palette](/color_palette.png)
-
-You can adjust the colors in the `custom_theme.scss` file.
-
-### Local rendering
-
-After the edits, the presentation can be rendered locally either:
-
-1. (preferred) Using your IDE (RStudio, VSCode, etc.) and the Quarto extension.
-2. the command line. The command to render the presentation is:
-
+1. **VS Code/RStudio** (recommended): Use the Quarto extension and render button
+2. **Command line**:
 ```bash
 quarto render
 ```
+
+The rendered presentation will be saved as `index.html`.
+
+### Customization
+
+- **Content**: Edit `presentation.qmd` to modify slides
+- **Styling**: Adjust colors and fonts in `custom_theme.scss`
+- **Configuration**: Modify settings in `_quarto.yml`
+
+## Features
+
+- **Dynamic QR Codes**: Automatically generated QR codes for easy sharing
+- **LoQE Branding**: Custom color palette and Laboratory of Quantitative Ecology styling
+- **Responsive Design**: Works on desktop and mobile devices
+- **Self-contained**: All resources embedded for offline viewing
+
+## Laboratory of Quantitative Ecology
+
+This presentation represents work from the Laboratory of Quantitative Ecology at Charles University.
+
+**Contact**: Ondřej Mottl  
+📧 Ondrej.mottl@gmail.com  
+🌐 [Laboratory Website](https://ondrejmottl.github.io/lab/about_the_lab.html)  
+🐱 [GitHub](https://github.com/OndrejMottl)
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+*Built with ❤️ using Quarto and Reveal.js*
 
 ## Publishing
 

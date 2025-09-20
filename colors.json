@@ -1,9 +1,18 @@
 {
-  "black": "#000000ff",
-  "white": "#ffffffff",
-  "grey": "#808080ff",
-  "byzantium": "#8f286fff",
-  "harvest-gold": "#eca400ff",
-  "persian-green": "#1b998bff",
-  "cerulean": "#006992ff"
+  "primary": {
+    "white": "#F2F4F2",
+    "black": "#1F2937",
+    "teal": "#00857E",
+    "pistachio": "#87BF79",
+    "seal_brown": "#641F03",
+    "dark_green": "#002A28",
+    "fulvous": "#D47F14"
+  },
+  "semantic": {
+    "lightCodeBackground": "white",
+    "tableStripeBackground": "white",
+    "blockquoteBackground": "white",
+    "codeBlockBackground": "white",
+    "shadowBackground": "white"
+  }
 }
