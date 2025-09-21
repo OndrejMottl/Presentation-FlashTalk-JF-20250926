@@ -1,5 +1,4 @@
 project:
-  title: "Laboratory of Quantitative Ecology"
   pre-render: "R/00_Config_file.R"
 
 format: 
@@ -10,5 +9,7 @@ format:
     preview-links: auto
     output-file: "index"
     output-ext: "html"
+    pdf-separate-fragments: true
     include-in-header: "fonts-include.html"
     highlight-style: github-light
+    center-title-slide: false
