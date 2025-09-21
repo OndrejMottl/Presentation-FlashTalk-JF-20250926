@@ -1,3 +1,7 @@
+<!--- Slide 0 Title Slide --->
+
+# {.title} 
+
 ```{r}
 #| label: setup
 #| include: false
@@ -50,8 +54,6 @@ slides_url <-
   )
 ```
 
-# {.title}
-
 <br>
 
 :::: {.columns}
@@ -99,11 +101,12 @@ Laboratory of Quantitative Ecology
 
 [Junior Faculty Conference 2025]{.text-color-pistachio}
 
-[bit.ly/LoQE]{.text-color-fulvous}
+[bit.ly/CUNI_QuantitativeEcology](https://bit.ly/CUNI_QuantitativeEcology){.text-color-fulvous}
 :::
 
 ::::
 
+<!--- Slide 1 This presentation --->
 
 ## [This presentation]{.text-color-white} {.title}
 
@@ -143,18 +146,191 @@ include_local_figure("QR/qr_slides.svg")
 
 ::::
 
+::: {.text-center .text-size-heading3 .blockquote}
+Scan to follow along!
+:::
 
-# [Outro]{.text-bold .r-fit-text .text-color-white} {.title}
+<!--- Slide 2: A Planet Under Pressure--->
 
-## About me
+## IPCC: A Planet Under Pressure 
+
+<br>
+
+```{r}
+#| label: IPCC-AR6_B
+#| fig-alt: "IPCC AR6 SYR SPM Figure 3"
+include_local_figure("IPCC/IPCC_AR6_SYR_SPM_Figure3_B.png")
+```
+
+::: {.footer}
+*Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf), Figure SPM.3*
+:::
+
+::: {.blockquote}
+Even at ~2 °C warming (1.7–2.3 °C), populations are projected to face [several weeks per year]{.text-highlight-dark_green} of [lethal heat–humidity conditions]{.text-highlight-fulvous} that pose a risk of death from hyperthermia.
+:::
+
+## IPCC: A Planet Under Pressure 
+
+<br>
+
+```{r}
+#| label: IPCC-AR6_A
+#| fig-alt: "IPCC AR6 SYR SPM Figure 3"
+include_local_figure("IPCC/IPCC_AR6_SYR_SPM_Figure3_A.png")
+```
+
+::: {.blockquote}
+Even at ~2 °C warming, [18% of all assessed species]{.text-highlight-dark_green} are projected to be exposed to potentially [dangerous temperature conditions]{.text-highlight-fulvous}.
+:::
+
+::: {.footer}
+*Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf), Figure SPM.3*
+:::
+
+<!--- potential slide
+
+## IPCC: A Planet Under Pressure 
+
+```{r}
+#| label: IPCC-AR6_C
+#| fig-alt: "IPCC AR6 SYR SPM Figure 3"
+include_local_figure("IPCC/IPCC_AR6_SYR_SPM_Figure3_C.png")
+```
+
+::: {.blockquote}
+Even at ~2 °C warming, growth in [global agricultural productivity]{.text-highlight-dark_green} is slowed, with increased [risks of acute food insecurity]{.text-highlight-fulvous} in many mid- to low-latitude regions.
+:::
+
+::: {.footer}
+*Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf), Figure SPM.3*
+:::
+
+--->
+
+<!--- Slide 3: The Big Ecological Challenges We Face--->
+
+## The Big Ecological Challenges We Face {background-image="Materials/Pexels/pexels-justus-menke-3490295-5214145.jpg" background-opacity="0.35"}
+
+<br>
 
 :::: {.columns}
 
-::: {.column width="25%"}
+::: {.column width="25%" .fragment .blockquote}
+#### 🌍Climate change
+
+- intensifying extremes
+- destabilising ecosystems
+
+:::
+
+::: {.column width="1%"}
+:::
+
+::: {.column width="25%" .fragment .blockquote}
+#### 🌱Biodiversity loss 
+
+-  species declines
+-  risk of ecosystem collapse
+
+:::
+
+::: {.column width="1%"}
+:::
+
+::: {.column width="25%".fragment .blockquote}
+#### 🚜Land-use change
+
+- deforestation
+- agricultural intensification
+- urbanisation
+
+:::
+
+:::: 
+
+::: {.footer}
+Image by Justus Menke from Pexels
+:::
+
+<!--- Slide 4: What We Still Don’t Know--->
+
+## Human Impact
+
+<br>
+
+:::: {.columns}
+
+::: {.column width="33%" .fragment}
+```{r}
+#| label: when-1
+include_local_figure("AI_generated/prehistoric_man.jpeg")
+```
+:::
+
+::: {.column width="33%" .fragment}
+
+```{r}
+#| label: when-2
+include_local_figure("AI_generated/ricefield.jpeg")
+```
+:::
+
+::: {.column width="33%" .fragment}
+
+```{r}
+#| label: when-3
+include_local_figure("AI_generated/industrialization.jpeg")
+```
+
+:::
+
+::::
+
+::: {.fragment .text-center .text-size-heading3 .blockquote}
+Missing ecological baselines to understand long-term biodiversity dynamics
+:::
+
+::: {.footer}
+Images created by Bing 
+:::
+
+<!--- Slide 5: Hi, I am Ondra--->
+
+## 🙋Hi! I am Ondřej Mottl
+
+<br>
+
+:::: {.columns}
+
+::: {.column width="30%"}
 ```{r}
 #| label: personal sticker
-include_local_figure("About/personal_sticker.png")
+include_local_figure("About/head_photo.png")
 ```
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="65%"}
+- 🌿Assistant Professor of Vegetation Ecology at the [Department of Botany](https://natur.cuni.cz/en/biology/departments-and-work-places/department-of-botany)
+
+- 🧑‍💻 Head of the [Laboratory of Quantitative Ecology](https://ondrejmottl.github.io/lab/about_the_lab.html)
+
+- ♻️[Open Science Champion](https://openscience.cuni.cz/OSCIEN-161.html)
+
+:::
+
+::::
+
+:::: {.columns}
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="25%"}
 
 ```{r}
 #| label: linktree QR
@@ -173,22 +349,37 @@ qrcode::generate_svg(
 
 include_local_figure("QR/qr_personal_web.svg")
 ```
+
 :::
 
-::: {.column width="5%"}
+::: {.column width="8%"}
 :::
 
-::: {.column width="70%"}
-[Ondřej Mottl]{.text-bold .r-fit-text .text-color-black}
-Assistant Professor at [Charles University](https://cuni.cz/UK-1.html)
 
-Head of the 🧑‍💻 [Laboratory of Quantitative Ecology](https://ondrejmottl.github.io/lab/about_the_lab.html)
+::: {.column width="65%" .text-right}
 
-* 📧 Ondrej.mottl(at)gmail.com
-* 🦋 [ondrejmottl.bsky.social](https://bsky.app/profile/ondrejmottl.bsky.social)
-* 🐱 [Github](https://github.com/OndrejMottl)
-* 🆔 [ORCID](https://orcid.org/0000-0002-9796-5081)
-* 🌐 [Personal webpage](https://ondrejmottl.github.io/)
+📧 Ondrej.mottl(at)gmail.com
+
+🦋 [ondrejmottl.bsky.social](https://bsky.app/profile/ondrejmottl.bsky.social)
+
+🐱 [Github](https://github.com/OndrejMottl)
+
+🆔 [ORCID](https://orcid.org/0000-0002-9796-5081)
+
+🌐 [Personal webpage](https://ondrejmottl.github.io/)
 :::
 
 ::::
+
+::: {.footer}
+photo by Vladimír Šigut (CUNI)
+:::
+
+
+<!--- Slide 6: Research Focus & Tools--->
+<!--- Slide 7: Key Active Projects--->
+<!--- Slide 8: Lab Structure--->
+<!--- Slide 9: Future Directions & Call to Collaboration--->
+<!--- Slide 10: Closing--->
+
+
