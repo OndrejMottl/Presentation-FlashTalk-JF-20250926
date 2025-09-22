@@ -157,9 +157,9 @@ Scan to follow along!
 ::: {.column width="15%"}
 :::
 
-::: {.column width="70%" .text-color-black .text-underline}
+::: {.column width="70%"}
 
-::: {.r-fit-text}
+::: {.r-fit-text .text-bold .text-color-black .text-underline}
 18%
 :::
 
@@ -175,11 +175,11 @@ Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads
 :::
 
 
-## IPCC: A Planet Under Pressure 
+## IPCC: A Planet Under Pressure {.text-center} 
 
 <br>
 
-::: {.blockquote}
+::: {.blockquote .text-left}
 Even at ~2 °C warming (1.7–2.3 °C), populations are projected to face [several weeks per year]{.text-highlight-dark_green} of [lethal heat–humidity conditions]{.text-highlight-fulvous} that pose a risk of death from hyperthermia.
 :::
 
@@ -194,9 +194,6 @@ include_local_figure("IPCC/IPCC_AR6_SYR_SPM_Figure3_B.png")
 ::: {.footer}
 *Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf), Figure SPM.3*
 :::
-
-
-
 
 <!--- potential slide
 
@@ -220,11 +217,11 @@ Even at ~2 °C warming, growth in [global agricultural productivity]{.text-highl
 
 <!--- Slide 3: The Big Ecological Challenges We Face--->
 
-## The Big Ecological Challenges We Face {background-image="Materials/Pexels/pexels-justus-menke-3490295-5214145.jpg" background-opacity="0.35"}
+## The Big Ecological Challenges We Face {background-image="Materials/Pexels/pexels-justus-menke-3490295-5214145.jpg" background-opacity="0.35" .text-center}
 
 <br>
 
-:::: {.columns}
+:::: {.columns .text-center}
 
 ::: {.column width="25%" .fragment .blockquote}
 #### 🌍Climate change
@@ -265,7 +262,7 @@ Image by Justus Menke from Pexels
 
 <!--- Slide 4: What We Still Don’t Know--->
 
-## Human Impact
+## Human Impact {.text-center}
 
 <br>
 
@@ -297,7 +294,7 @@ include_local_figure("AI_generated/industrialization.jpeg")
 
 ::::
 
-::: {.fragment .text-center .text-size-heading3 .blockquote}
+::: {.fragment .text-size-heading3 .blockquote}
 Missing ecological baselines to understand [long-term biodiversity]{.text-highlight-fulvous} dynamics
 :::
 
@@ -307,7 +304,7 @@ Images created by Bing
 
 <!--- Slide 5: Hi, I am Ondra--->
 
-## 🙋Hi! I am Ondřej Mottl
+## 🙋Hi! I am Ondřej Mottl {.text-center}
 
 :::: {.columns}
 
@@ -319,7 +316,7 @@ include_local_figure("About/head_photo.png")
 
 :::
 
-::: {.column width="65%"}
+::: {.column width="65%" .text-left}
 
 <br>
 
@@ -335,7 +332,7 @@ include_local_figure("About/head_photo.png")
 
 :::: {.columns}
 
-::: {.column width="65%"}
+::: {.column width="65%" .text-left}
 
 📧 Ondrej.mottl(at)gmail.com
 
@@ -383,11 +380,244 @@ include_local_figure("QR/qr_personal_web.svg")
 photo by Vladimír Šigut (CUNI)
 :::
 
-
 <!--- Slide 6: Research Focus & Tools--->
+
+## Research Focus & Tools {.text-center}
+
+<br>
+<br>
+
+:::: {.columns}
+
+::: {.column width="30%" .fragment}
+#### Biodiversity patterns across scales
+
+```{r}
+#| label: biodiversity-patterns
+include_local_figure("AI_generated/biodiversity_nobg.png")
+```
+
+:::
+
+::: {.column width="3%"}
+:::
+
+::: {.column width="30%" .fragment}
+#### Big data & methods advancement
+
+```{r}
+#| label: big-data
+include_local_figure("AI_generated/big_data_nobg.png")
+```
+
+:::
+
+::: {.column width="3%"}
+:::
+
+::: {.column width="30%" .fragment}
+#### Open Science & reproducibility
+
+```{r}
+#| label: open-science
+include_local_figure("AI_generated/open_science_nobg.png")
+```
+
+:::
+
+::::
+
+::: {.footer}
+Images created by OpenAI GPT-5
+:::
+
 <!--- Slide 7: Key Active Projects--->
+
+## {.text-center}
+
+<!---BIODYNAMICS  --->
+
+:::: {.columns .fragment}
+
+::: {.column width="15%"}
+
+```{r}
+#| label: biodynamics-logo
+include_local_figure("Logos/logo_BIODYNAMICS.png")
+```
+
+:::
+
+::: {.column width="85%" .text-left}
+**BIODYNAMICS** – Spatio-temporal dynamics of biotic interactions during the Holocene
+
+:::{.text-smaller}
+[PI]{.text-highlight-fulvous} | 2023–2027 |Funded by the [Czech Science Foundation (GAČR)](https://gacr.cz/en/)
+:::
+
+:::
+
+::::
+
+<!---FVP  --->
+
+:::: {.columns .fragment}
+
+::: {.column width="15%"}
+
+```{r}
+#| label: fvp-logo
+include_local_figure("Logos/logo_FVP.png")
+```
+
+:::
+
+::: {.column width="85%" .text-left}
+**Functional Vegetation Paleoecology** – Using past vegetation data to anticipate climate impacts
+
+:::{.text-smaller}
+[PI]{.text-highlight-fulvous} | 2025–2029 |Funded by the [PRIMUS program of Charles University](https://cuni.cz/UKEN-1.html) 
+:::
+
+:::
+
+::::
+
+<!---MEMELAND  --->
+
+:::: {.columns .fragment}
+
+::: {.column width="15%"}
+
+```{r}
+#| label: memeland-logo
+include_local_figure("Logos/logo_ERC.png")
+```
+
+:::
+
+::: {.column width="85%" .text-left}
+**MEMELAND** – Molecular Ecology of Medieval European Landscapes
+
+:::{.text-smaller}
+[Partner]{.text-highlight-dark_green} | 2025–2031 |Funded by the [ERC Synergy Grant](https://erc.europa.eu/funding/synergy-grants)
+:::
+
+:::
+
+::::
+
+<!---PalaeOpen --->
+
+:::: {.columns .fragment}
+
+::: {.column width="15%"}
+
+```{r}
+#| label: palaeopen-logo
+include_local_figure("Logos/PalaeOpen_logo.png")
+```
+
+:::
+
+::: {.column width="85%" .text-left}
+**PalaeOpen** – Open Palaeoecological Data 
+
+:::{.text-smaller}
+[Steering Committee Member]{.text-highlight-teal} | 2025-2029 | Funded by the [COST Action](https://www.cost.eu/actions/CA20129/)
+:::
+
+:::
+
+::::
+
+
+::: {.footer}
+Key Active Projects
+:::
+
 <!--- Slide 8: Lab Structure--->
+
+## Laboratory of Quantitative Ecology {.text-center}
+
+<br>
+
+```{r}
+#| label: group_photo
+include_local_figure("About/lab_photo_2025.jpg")
+```
+
+## Laboratory of Quantitative Ecology {.text-center}
+
+<br>
+
+:::::: {.columns}
+
+::::: {.column width="50%" .fragment}
+
+:::: {.columns}
+
+#### PhD Students
+
+::: {.column width="40%"}
+
+```{r}
+#| label: Bryan
+include_local_figure("About/Bryan.jpg")
+```
+
+Bryan Novio
+
+:::
+
+::: {.column width="40%"}
+
+```{r}
+#| label: Naty
+include_local_figure("About/Naty.png")
+```
+
+Natalie Hanusova
+
+:::
+
+::::
+
+:::::
+
+::::: {.column width="20%" .fragment}
+
+#### Technician
+
+
+```{r}
+#| label: Frieda
+include_local_figure("About/Frieda.jpeg")
+```
+
+Friederika Wolke
+
+:::::
+
+::::: {.column width="20%" .fragment}
+
+#### Alumni
+
+```{r}
+#| label: Marketa
+include_local_figure("About/Marketa.jpeg")
+```
+
+Marketa Tumova
+
+:::::
+
+::::::
+
 <!--- Slide 9: Future Directions & Call to Collaboration--->
+
+##
+
 <!--- Slide 10: Closing--->
 
-
+##
