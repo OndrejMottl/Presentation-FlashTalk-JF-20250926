@@ -310,7 +310,7 @@ Images created by Bing
 
 ::: {.column width="35%"}
 ```{r}
-#| label: personal sticker
+#| label: personal photo
 include_local_figure("About/head_photo.png")
 ```
 
@@ -326,13 +326,18 @@ include_local_figure("About/head_photo.png")
 
 ♻️[Open Science Champion](https://openscience.cuni.cz/OSCIEN-161.html)
 
+🎩Secretary of the [Junior Faculty](https://natur.cuni.cz/en/research/junior-faculty)
+
 :::
 
 ::::
 
 :::: {.columns}
 
-::: {.column width="65%" .text-left}
+::: {.column width="8%"}
+:::
+
+::: {.column width="60%" .text-left .text-smaller}
 
 📧 Ondrej.mottl(at)gmail.com
 
@@ -349,7 +354,7 @@ include_local_figure("About/head_photo.png")
 :::
 
 
-::: {.column width="25%"}
+::: {.column width="22%"}
 
 ```{r}
 #| label: linktree QR
@@ -371,7 +376,7 @@ include_local_figure("QR/qr_personal_web.svg")
 
 :::
 
-::: {.column width="2%"}
+::: {.column width="5%"}
 :::
 
 ::::
@@ -379,6 +384,84 @@ include_local_figure("QR/qr_personal_web.svg")
 ::: {.footer}
 photo by Vladimír Šigut (CUNI)
 :::
+
+<!--- Slide 8: Lab Structure--->
+
+## Laboratory of Quantitative Ecology {.text-center}
+
+<br>
+
+```{r}
+#| label: group_photo
+include_local_figure("About/lab_photo_2025.jpg")
+```
+
+## Laboratory of Quantitative Ecology {.text-center}
+
+<br>
+
+:::::: {.columns}
+
+::::: {.column width="50%" .fragment}
+
+:::: {.columns}
+
+#### PhD Students
+
+::: {.column width="40%"}
+
+```{r}
+#| label: Bryan
+include_local_figure("About/Bryan.jpg")
+```
+
+Bryan Novio
+
+:::
+
+::: {.column width="40%"}
+
+```{r}
+#| label: Naty
+include_local_figure("About/Naty.png")
+```
+
+Natalie Hanusova
+
+:::
+
+::::
+
+:::::
+
+::::: {.column width="20%" .fragment}
+
+#### Technician
+
+
+```{r}
+#| label: Frieda
+include_local_figure("About/Frieda.jpeg")
+```
+
+Friederika Wolke
+
+:::::
+
+::::: {.column width="20%" .fragment}
+
+#### Alumni
+
+```{r}
+#| label: Marketa
+include_local_figure("About/Marketa.jpeg")
+```
+
+Marketa Tumova
+
+:::::
+
+::::::
 
 <!--- Slide 6: Research Focus & Tools--->
 
@@ -536,88 +619,111 @@ include_local_figure("Logos/PalaeOpen_logo.png")
 Key Active Projects
 :::
 
-<!--- Slide 8: Lab Structure--->
+<!--- Slide 9: Future Directions & Call to Collaboration--->
 
-## Laboratory of Quantitative Ecology {.text-center}
-
-<br>
-
-```{r}
-#| label: group_photo
-include_local_figure("About/lab_photo_2025.jpg")
-```
-
-## Laboratory of Quantitative Ecology {.text-center}
+## Whats next? 🤔 {.text-center}
 
 <br>
+<br>
 
-:::::: {.columns}
+::: {.incremental}
 
-::::: {.column width="50%" .fragment}
-
-:::: {.columns}
-
-#### PhD Students
-
-::: {.column width="40%"}
-
-```{r}
-#| label: Bryan
-include_local_figure("About/Bryan.jpg")
-```
-
-Bryan Novio
+- Launch of PRIMUS and ERC projects
+- Expanding international collaborations and networks
+- Linking past ecological records with predictive models
 
 :::
 
-::: {.column width="40%"}
+<br>
+
+::: {.blockquote .text-left .fragment}
+This is a call for collaboration! If you are interested in any of the above topics, please reach out!
+:::
+
+
+<!--- Slide 10: Closing--->
+
+## {.text-center}
+
+<br>
+
+:::: {.columns}
+
+::: {.column width="20%"}
 
 ```{r}
-#| label: Naty
-include_local_figure("About/Naty.png")
+#| label: loqe-logo-end
+include_local_figure("Logos/LoQE_logo.png")
 ```
 
-Natalie Hanusova
+:::
 
+::: {.column width="80%"}
 :::
 
 ::::
 
-:::::
+:::: {.r-hstack}
+::: {data-id="box1" style="background: `r loqe_cols['teal']`; width: 135px; height: 15px; margin: 0px;"}
+:::
 
-::::: {.column width="20%" .fragment}
+::: {data-id="box2" style="background: `r loqe_cols['pistachio']`; width: 405px; height: 15px; margin: 0px;"}
+:::
 
-#### Technician
+::: {data-id="box3" style="background: `r loqe_cols['seal_brown']`; width: 225px; height: 15px; margin: 0px;"}
+:::
 
+::: {data-id="box4" style="background: `r loqe_cols['fulvous']`; width: 135px; height: 15px; margin: 0px;"}
+:::
+::::
+
+<br>
+
+::: {.text-color-green_dark .text-font-heading .text-bold .text-size-heading3}
+Laboratory of Quantitative Ecology
+:::
+
+<br>
+
+:::: {.columns}
+
+::: {.column width="20%"}
 
 ```{r}
-#| label: Frieda
-include_local_figure("About/Frieda.jpeg")
+#| label: loqe-qr-end
+qr_loqe <-
+  qrcode::qr_code(
+    "https://bit.ly/CUNI_QuantitativeEcology",
+    ecl = "H"
+  )
+
+qrcode::generate_svg(
+  qrcode = qr_loqe,
+  filename = here::here("Materials/QR/qr_loqe.svg"),
+  foreground = loqe_cols['dark_green'],
+  background = loqe_cols['white']
+)
+
+include_local_figure("QR/qr_loqe.svg")
 ```
+:::
 
-Friederika Wolke
+::: {.column width="60%" .text-left .text-size-body}
+[👤](https://ondrejmottl.github.io/)Ondřej Mottl
 
-:::::
+[Junior Faculty Conference 2025]{.text-highlight-pistachio}
 
-::::: {.column width="20%" .fragment}
+[bit.ly/CUNI_QuantitativeEcology](https://bit.ly/CUNI_QuantitativeEcology){.text-color-fulvous}
+:::
 
-#### Alumni
+::: {.column width="18%"}
 
 ```{r}
-#| label: Marketa
-include_local_figure("About/Marketa.jpeg")
+#| label: personal sticker
+include_local_figure("About/personal_sticker.png")
 ```
 
-Marketa Tumova
+:::
 
-:::::
-
-::::::
-
-<!--- Slide 9: Future Directions & Call to Collaboration--->
-
-##
-
-<!--- Slide 10: Closing--->
-
-##
+::::
+<!--- End of presentation --->
