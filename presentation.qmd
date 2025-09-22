@@ -84,7 +84,7 @@ include_local_figure("Logos/LoQE_logo.png")
 :::
 ::::
 
-::: {.text-color-green_dark .text-font-heading .text-size-heading2 .text-bold}
+::: {.text-color-dark_green .text-font-heading .text-size-heading2 .text-bold}
 Laboratory of Quantitative Ecology
 :::
 
@@ -224,7 +224,7 @@ Even at ~2 °C warming, growth in [global agricultural productivity]{.text-highl
 :::: {.columns .text-center}
 
 ::: {.column width="25%" .fragment .blockquote}
-#### 🌍Climate change
+#### 🌍[Climate change]{.text-highlight-black .text-bold}
 
 - intensifying extremes
 - destabilising ecosystems
@@ -235,7 +235,7 @@ Even at ~2 °C warming, growth in [global agricultural productivity]{.text-highl
 :::
 
 ::: {.column width="25%" .fragment .blockquote}
-#### 🌱Biodiversity loss 
+#### 🌱[Biodiversity loss]{.text-highlight-black .text-bold}
 
 -  species declines
 -  risk of ecosystem collapse
@@ -245,8 +245,8 @@ Even at ~2 °C warming, growth in [global agricultural productivity]{.text-highl
 ::: {.column width="1%"}
 :::
 
-::: {.column width="25%".fragment .blockquote}
-#### 🚜Land-use change
+::: {.column width="25%" .fragment .blockquote}
+#### 🚜[Land-use change]{.text-highlight-black .text-bold}
 
 - deforestation
 - agricultural intensification
@@ -295,7 +295,7 @@ include_local_figure("AI_generated/industrialization.jpeg")
 ::::
 
 ::: {.fragment .text-size-heading3 .blockquote}
-Missing ecological baselines to understand [long-term biodiversity]{.text-highlight-fulvous} dynamics
+Missing ecological baselines to understand [long-term biodiversity]{.text-highlight-dark_green} dynamics
 :::
 
 ::: {.footer}
@@ -320,7 +320,7 @@ include_local_figure("About/head_photo.png")
 
 <br>
 
-🌿Assistant Professor of Vegetation Ecology at the [Department of Botany](https://natur.cuni.cz/en/biology/departments-and-work-places/department-of-botany)
+🌿[Assistant Professor]{.text-highlight-dark_green} of [Vegetation Ecology]{.text-highlight-teal} at the [Department of Botany](https://natur.cuni.cz/en/biology/departments-and-work-places/department-of-botany)
 
 🧑‍💻 Head of the [Laboratory of Quantitative Ecology](https://ondrejmottl.github.io/lab/about_the_lab.html)
 
@@ -406,7 +406,7 @@ include_local_figure("About/lab_photo_2025.jpg")
 
 :::: {.columns}
 
-#### PhD Students
+#### [PhD Students]{.text-highlight-dark_green}
 
 ::: {.column width="40%"}
 
@@ -436,7 +436,7 @@ Natalie Hanusova
 
 ::::: {.column width="20%" .fragment}
 
-#### Technician
+#### [Technician]{.text-highlight-teal}
 
 
 ```{r}
@@ -450,7 +450,7 @@ Friederika Wolke
 
 ::::: {.column width="20%" .fragment}
 
-#### Alumni
+#### [Alumni]{.text-highlight-pistachio}
 
 ```{r}
 #| label: Marketa
@@ -473,7 +473,7 @@ Marketa Tumova
 :::: {.columns}
 
 ::: {.column width="30%" .fragment}
-#### Biodiversity patterns across scales
+#### [Biodiversity patterns]{.text-highlight-dark_green} across scales
 
 ```{r}
 #| label: biodiversity-patterns
@@ -486,7 +486,7 @@ include_local_figure("AI_generated/biodiversity_nobg.png")
 :::
 
 ::: {.column width="30%" .fragment}
-#### Big data & methods advancement
+#### [Big data]{.text-highlight-teal} & [methods advancement]{.text-highlight-teal}
 
 ```{r}
 #| label: big-data
@@ -499,7 +499,7 @@ include_local_figure("AI_generated/big_data_nobg.png")
 :::
 
 ::: {.column width="30%" .fragment}
-#### Open Science & reproducibility
+#### [Open Science]{.text-highlight-pistachio} & [reproducibility]{.text-highlight-pistachio}
 
 ```{r}
 #| label: open-science
@@ -532,10 +532,10 @@ include_local_figure("Logos/logo_BIODYNAMICS.png")
 :::
 
 ::: {.column width="85%" .text-left}
-**BIODYNAMICS** – Spatio-temporal dynamics of biotic interactions during the Holocene
+**[BIODYNAMICS]{.text-highlight-dark_green}** – Spatio-temporal dynamics of biotic interactions during the [Holocene]{.text-highlight-seal_brown}
 
 :::{.text-smaller}
-[PI]{.text-highlight-fulvous} | 2023–2027 |Funded by the [Czech Science Foundation (GAČR)](https://gacr.cz/en/)
+[PI]{.text-highlight-fulvous} | 2023–2027 | Funded by the [Czech Science Foundation (GAČR)](https://gacr.cz/en/)
 :::
 
 :::
@@ -556,10 +556,10 @@ include_local_figure("Logos/logo_FVP.png")
 :::
 
 ::: {.column width="85%" .text-left}
-**Functional Vegetation Paleoecology** – Using past vegetation data to anticipate climate impacts
+**[Functional Vegetation Paleoecology]{.text-highlight-dark_green}** – Using [past vegetation data]{.text-highlight-seal_brown} to anticipate climate impacts
 
 :::{.text-smaller}
-[PI]{.text-highlight-fulvous} | 2025–2029 |Funded by the [PRIMUS program of Charles University](https://cuni.cz/UKEN-1.html) 
+[PI]{.text-highlight-fulvous} | 2025–2029 | Funded by the [PRIMUS program of Charles University](https://cuni.cz/UKEN-1.html) 
 :::
 
 :::
@@ -580,10 +580,10 @@ include_local_figure("Logos/logo_ERC.png")
 :::
 
 ::: {.column width="85%" .text-left}
-**MEMELAND** – Molecular Ecology of Medieval European Landscapes
+**[MEMELAND]{.text-highlight-dark_green}** – Molecular Ecology of [Medieval]{.text-highlight-seal_brown} European Landscapes
 
 :::{.text-smaller}
-[Partner]{.text-highlight-dark_green} | 2025–2031 |Funded by the [ERC Synergy Grant](https://erc.europa.eu/funding/synergy-grants)
+[Partner]{.text-highlight-teal} | 2025–2031 | Funded by the [ERC Synergy Grant](https://erc.europa.eu/funding/synergy-grants)
 :::
 
 :::
@@ -604,10 +604,10 @@ include_local_figure("Logos/PalaeOpen_logo.png")
 :::
 
 ::: {.column width="85%" .text-left}
-**PalaeOpen** – Open Palaeoecological Data 
+**[PalaeOpen]{.text-highlight-dark_green}** – Open [Palaeoecological Data]{.text-highlight-seal_brown} 
 
 :::{.text-smaller}
-[Steering Committee Member]{.text-highlight-teal} | 2025-2029 | Funded by the [COST Action](https://www.cost.eu/actions/CA20129/)
+[Steering Committee Member]{.text-highlight-pistachio} | 2025-2029 | Funded by the [COST Action](https://www.cost.eu/actions/CA20129/)
 :::
 
 :::
@@ -621,23 +621,23 @@ Key Active Projects
 
 <!--- Slide 9: Future Directions & Call to Collaboration--->
 
-## Whats next? 🤔 {.text-center}
+## What's next? 🤔 {.text-center}
 
 <br>
 <br>
 
 ::: {.incremental}
 
-- Launch of PRIMUS and ERC projects
-- Expanding international collaborations and networks
-- Linking past ecological records with predictive models
+- Launch of [PRIMUS]{.text-highlight-dark_green} and [ERC]{.text-highlight-dark_green} projects
+- Expanding [international collaborations]{.text-highlight-teal} and networks
+- Linking [past ecological records]{.text-highlight-seal_brown} with [predictive models]{.text-highlight-pistachio}
 
 :::
 
 <br>
 
-::: {.blockquote .text-left .fragment}
-This is a call for collaboration! If you are interested in any of the above topics, please reach out!
+::: {.blockquote .text-left .fragment .text-center}
+This is a [call for collaboration]{.text-highlight-fulvous}! If you are interested in any of the above topics, please [reach out]{.text-highlight-dark_green}!
 :::
 
 
@@ -679,7 +679,7 @@ include_local_figure("Logos/LoQE_logo.png")
 
 <br>
 
-::: {.text-color-green_dark .text-font-heading .text-bold .text-size-heading3}
+::: {.text-color-dark_green .text-font-heading .text-bold .text-size-heading3}
 Laboratory of Quantitative Ecology
 :::
 
