@@ -1,7 +1,5 @@
 <!--- Slide 0 Title Slide --->
 
-# {.title} 
-
 ```{r}
 #| label: setup
 #| include: false
@@ -86,7 +84,7 @@ include_local_figure("Logos/LoQE_logo.png")
 :::
 ::::
 
-::: {.text-color-white .text-font-heading .text-size-heading2 .text-bold}
+::: {.text-color-green_dark .text-font-heading .text-size-heading2 .text-bold}
 Laboratory of Quantitative Ecology
 :::
 
@@ -99,7 +97,7 @@ Laboratory of Quantitative Ecology
 ::: {.column width="80%" .text-right .text-size-body}
 [👤](https://ondrejmottl.github.io/)Ondřej Mottl
 
-[Junior Faculty Conference 2025]{.text-color-pistachio}
+[Junior Faculty Conference 2025]{.text-highlight-pistachio}
 
 [bit.ly/CUNI_QuantitativeEcology](https://bit.ly/CUNI_QuantitativeEcology){.text-color-fulvous}
 :::
@@ -146,13 +144,44 @@ include_local_figure("QR/qr_slides.svg")
 
 ::::
 
-::: {.text-center .text-size-heading3 .blockquote}
+::: {.text-center .text-size-heading3 .blockquote .text-color-black}
 Scan to follow along!
 :::
 
 <!--- Slide 2: A Planet Under Pressure--->
 
+## Species to be exposed to [dangerous temperature]{.text-highlight-fulvous} condition {.bg-teal .text-center} 
+
+:::: {.columns}
+
+::: {.column width="15%"}
+:::
+
+::: {.column width="70%" .text-color-black .text-underline}
+
+::: {.r-fit-text}
+18%
+:::
+
+:::
+
+::: {.column width="15%"}
+:::
+
+::::
+
+::: {.footer}
+Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf)
+:::
+
+
 ## IPCC: A Planet Under Pressure 
+
+<br>
+
+::: {.blockquote}
+Even at ~2 °C warming (1.7–2.3 °C), populations are projected to face [several weeks per year]{.text-highlight-dark_green} of [lethal heat–humidity conditions]{.text-highlight-fulvous} that pose a risk of death from hyperthermia.
+:::
 
 <br>
 
@@ -166,27 +195,8 @@ include_local_figure("IPCC/IPCC_AR6_SYR_SPM_Figure3_B.png")
 *Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf), Figure SPM.3*
 :::
 
-::: {.blockquote}
-Even at ~2 °C warming (1.7–2.3 °C), populations are projected to face [several weeks per year]{.text-highlight-dark_green} of [lethal heat–humidity conditions]{.text-highlight-fulvous} that pose a risk of death from hyperthermia.
-:::
 
-## IPCC: A Planet Under Pressure 
 
-<br>
-
-```{r}
-#| label: IPCC-AR6_A
-#| fig-alt: "IPCC AR6 SYR SPM Figure 3"
-include_local_figure("IPCC/IPCC_AR6_SYR_SPM_Figure3_A.png")
-```
-
-::: {.blockquote}
-Even at ~2 °C warming, [18% of all assessed species]{.text-highlight-dark_green} are projected to be exposed to potentially [dangerous temperature conditions]{.text-highlight-fulvous}.
-:::
-
-::: {.footer}
-*Source: [IPCC AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf), Figure SPM.3*
-:::
 
 <!--- potential slide
 
@@ -288,7 +298,7 @@ include_local_figure("AI_generated/industrialization.jpeg")
 ::::
 
 ::: {.fragment .text-center .text-size-heading3 .blockquote}
-Missing ecological baselines to understand long-term biodiversity dynamics
+Missing ecological baselines to understand [long-term biodiversity]{.text-highlight-fulvous} dynamics
 :::
 
 ::: {.footer}
@@ -299,11 +309,9 @@ Images created by Bing
 
 ## 🙋Hi! I am Ondřej Mottl
 
-<br>
-
 :::: {.columns}
 
-::: {.column width="30%"}
+::: {.column width="35%"}
 ```{r}
 #| label: personal sticker
 include_local_figure("About/head_photo.png")
@@ -311,15 +319,15 @@ include_local_figure("About/head_photo.png")
 
 :::
 
-::: {.column width="5%"}
-:::
-
 ::: {.column width="65%"}
-- 🌿Assistant Professor of Vegetation Ecology at the [Department of Botany](https://natur.cuni.cz/en/biology/departments-and-work-places/department-of-botany)
 
-- 🧑‍💻 Head of the [Laboratory of Quantitative Ecology](https://ondrejmottl.github.io/lab/about_the_lab.html)
+<br>
 
-- ♻️[Open Science Champion](https://openscience.cuni.cz/OSCIEN-161.html)
+🌿Assistant Professor of Vegetation Ecology at the [Department of Botany](https://natur.cuni.cz/en/biology/departments-and-work-places/department-of-botany)
+
+🧑‍💻 Head of the [Laboratory of Quantitative Ecology](https://ondrejmottl.github.io/lab/about_the_lab.html)
+
+♻️[Open Science Champion](https://openscience.cuni.cz/OSCIEN-161.html)
 
 :::
 
@@ -327,8 +335,22 @@ include_local_figure("About/head_photo.png")
 
 :::: {.columns}
 
-::: {.column width="2%"}
+::: {.column width="65%"}
+
+📧 Ondrej.mottl(at)gmail.com
+
+🦋 [ondrejmottl.bsky.social](https://bsky.app/profile/ondrejmottl.bsky.social)
+
+🐱 [Github](https://github.com/OndrejMottl)
+
+🆔 [ORCID](https://orcid.org/0000-0002-9796-5081)
+
+🌐 [Personal webpage](https://ondrejmottl.github.io/)
 :::
+
+::: {.column width="8%"}
+:::
+
 
 ::: {.column width="25%"}
 
@@ -352,21 +374,7 @@ include_local_figure("QR/qr_personal_web.svg")
 
 :::
 
-::: {.column width="8%"}
-:::
-
-
-::: {.column width="65%" .text-right}
-
-📧 Ondrej.mottl(at)gmail.com
-
-🦋 [ondrejmottl.bsky.social](https://bsky.app/profile/ondrejmottl.bsky.social)
-
-🐱 [Github](https://github.com/OndrejMottl)
-
-🆔 [ORCID](https://orcid.org/0000-0002-9796-5081)
-
-🌐 [Personal webpage](https://ondrejmottl.github.io/)
+::: {.column width="2%"}
 :::
 
 ::::
