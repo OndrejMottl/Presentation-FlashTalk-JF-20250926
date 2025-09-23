@@ -1381,7 +1381,7 @@ generate_custom_theme_blockquote_styles <- function(custom_theme) {
     "blockquote {",
     paste0("  padding: ", custom_theme$blockquote$blockquotePadding, "; /* Following brand guidelines */"),
     paste0("  border-radius: ", custom_theme$blockquote$blockquoteBorderRadius, "; /* 2xl rounded corners */"),
-    "  background-color: rgba($teal, 0.1);",
+    "  background-color: darken($white, 20%);",
     paste0("  border-left: ", custom_theme$blockquote$blockquoteBorderWidth, " solid $teal;"),
     "  border-top: 2px solid $teal;",
     "  border-bottom: 2px solid $teal;",

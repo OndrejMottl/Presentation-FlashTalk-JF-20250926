@@ -410,7 +410,7 @@ ul ul {
 blockquote {
   padding: 16px 24px; /* Following brand guidelines */
   border-radius: 16px; /* 2xl rounded corners */
-  background-color: rgba($teal, 0.1);
+  background-color: darken($white, 20%);
   border-left: 6px solid $teal;
   border-top: 2px solid $teal;
   border-bottom: 2px solid $teal;
